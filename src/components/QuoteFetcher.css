@@ -1,0 +1,14 @@
+.button{
+    padding: 20px 20px;
+    background-color: #9a4593;
+    color: rgb(241, 237, 237);
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+}
+.quote-box{
+    margin-top: 30px;
+    border-radius: 8px;
+    border: 0.5px solid rgb(132, 84, 125);
+    background-color: #8d778c;
+}
